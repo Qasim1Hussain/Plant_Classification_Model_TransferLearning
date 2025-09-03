@@ -1,5 +1,5 @@
 # Plant_Disease_Classification description
-The project involves the classification model to detect disease plant leaves among four plants classs that includes Tomato, Cassava, Maize and Cashew.
+The project involves the classification model to detect disease plant leaves among four plants classes that includes Tomato, Cassava, Maize and Cashew.
 The Cashew plant dataset includes anthracnose, gummosis, leaf miner, red rust and healthy leaves. 
 The Cassava plant dataset includes bacterial blight, brown spot, green mite, mosaic and healthy leaves. 
 The Maize dataset includes fall armyworm, grasshopper, leaf beetle, leaf blight, leaf spot, streak virus and health leaves. 
